@@ -371,15 +371,16 @@ Formulář obsahuje pole pro výběr data akce, které používá knihovnu **[Fl
 - Na mobilech se otevře nativní dotykový picker (`disableMobile: false`)
 - Do e-mailu přijde datum ve formátu `dd.mm.rrrr` (např. `15.07.2026`)
 
-**Závislosti** (načítány z CDN, nepotřebují lokální soubory):
+**Závislosti** — Flatpickr 4.6.13 je uložený přímo na webu (žádné CDN, kvůli bezpečnosti a GDPR):
 ```html
 <!-- v <head> -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
+<link rel="stylesheet" href="css/vendor/flatpickr.min.css?v=4.6.13" />
 
 <!-- před </body> -->
-<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
-<script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/cs.js"></script>
+<script src="js/vendor/flatpickr.min.js?v=4.6.13"></script>
+<script src="js/vendor/flatpickr-cs.js?v=4.6.13"></script>
 ```
+Aktualizace: stáhnout nové soubory z `https://cdn.jsdelivr.net/npm/flatpickr@<verze>/dist/` (`flatpickr.min.js`, `flatpickr.min.css`, `l10n/cs.js`), přepsat soubory ve `vendor/` a změnit `?v=` v `index.html`.
 
 **Nastavení** (v `js/main.js`):
 ```js

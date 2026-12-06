@@ -1339,3 +1339,15 @@ footer {
 .zasady-page ul li { margin-bottom: 6px; }
 .zasady-page a { color: var(--red); text-decoration: none; }
 .zasady-page a:hover { text-decoration: underline; }
+
+/* Text jen pro vyhledávače a čtečky obrazovky (např. doplněk H1) */
+.sr-only,
+.hero-title .sr-only {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
